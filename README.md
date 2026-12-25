@@ -13,7 +13,7 @@ Copy these files to the card on a computer, and the camera should find a databas
 
 | Camera | Result |
 |---|---|
-| a7 II (ILCE-7M2) | Worked on one camera, December 2026 |
+| a7 II (ILCE-7M2) | Worked on one camera with a 128 GB card, December 2026 |
 | Anything else | Untested |
 
 If you try it on another model, please open an issue with the model, firmware version, card size and result.
@@ -41,7 +41,7 @@ If the prompt still appears, delete `PRIVATE/M4ROOT` from the card and try again
 
 - **"?" pictures in playback.** The photo database still lists a few photos from the card it came from. The photos themselves are not included.
 - **Video is untested.** The video lists are empty and come from an a7 III.
-- **Card sizes are untested.** Some Sony cards have database files of a different size.
+- **Other card sizes are untested.** Only a 128 GB card has been tried. Some Sony cards have database files of a different size.
 - Use it at your own risk, and never on a card holding your only copy of anything.
 
 ## What's in the card files
